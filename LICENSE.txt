@@ -1,0 +1,52 @@
+Abyss Works License
+
+Copyright (c) 2026 Alex Williams (Stardog Studios). All rights reserved.
+
+"Abyss Works" means the Abyss Works desktop app, its installer, and the
+workbench it comes with: the project template and everything in it (the
+tools, scripts, addons, docs, skills and instructions).
+
+1. Free to use
+   Anyone may download, install and use Abyss Works, at no cost, to make
+   games and other projects.
+
+2. Your games are yours
+   What you make with Abyss Works belongs to you. You may share, publish and
+   sell your games. The workbench files that Abyss Works copies into a game
+   may be used, changed and shipped as part of that game, in its project and
+   in its builds.
+
+3. What you may not do
+   Unless Stardog Studios agrees in writing, you may not:
+   - share, sell, rent or host copies of the Abyss Works app or installer
+     (point people to the official download instead);
+   - share or sell the workbench, or any large part of it, on its own, apart
+     from a game made with it (for example as a template, asset pack, kit,
+     plugin or course material);
+   - use Abyss Works, or copies, rewrites or translations of it (by hand or
+     with AI tools), to make a product that does the same job or competes
+     with it;
+   - take the app apart to copy it, except as far as the law allows despite
+     this term;
+   - remove or change this license or the copyright notices.
+
+4. Other people's software
+   Abyss Works includes software by others (Electron, Chromium, Node.js,
+   xterm.js, node-pty and other libraries, and the Godot engine when you
+   install it). Each of those stays under its own license, which these terms
+   don't change.
+
+5. No warranty
+   Abyss Works is provided "as is", with no warranty of any kind. Stardog
+   Studios is not liable for any damage or loss from using it, including lost
+   work or data. Keep backups of your projects (Abyss Works sets up git for
+   them).
+
+6. Ending
+   If you break these terms, your right to use Abyss Works ends. Games you
+   made while you kept to them stay yours.
+
+"Stardog Studios" in these terms means Alex Williams, trading as Stardog
+Studios, and any company Alex Williams forms under that name.
+
+Questions or permission requests: contact Stardog Studios.
